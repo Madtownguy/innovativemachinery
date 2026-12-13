@@ -18,6 +18,7 @@ h1,h2,h3{font-family:var(--hf);font-weight:600;text-transform:uppercase;line-hei
 /* utility bar (Methods-style red strip) */
 .util{background:var(--red);color:#fff;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
 .util .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;min-height:34px;align-items:center}
+.util .wrap a:only-child{margin-left:auto}
 .util a{color:#fff;text-decoration:none}.util a:hover{text-decoration:underline}
 .u-mail{text-transform:none;letter-spacing:0}
 
