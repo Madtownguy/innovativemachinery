@@ -1,0 +1,16 @@
+# Innovative Machinery
+> Quote desk for CNC machines from FANUC, Nakamura-Tome, YASDA, OKK, KIWA and United Grinding, for manufacturers worldwide. Quotes by email. Not an official manufacturer site.
+
+## Pages
+- [Machine lines](https://innovativemachinery.com/machines/)
+- [About and FAQ](https://innovativemachinery.com/about.html)
+- [Request a quote](https://innovativemachinery.com/#contact)
+
+## Machine lines
+- [FANUC ROBODRILL](https://innovativemachinery.com/machines/fanuc-robodrill.html): ask for a written quote; send the part envelope, material and volume
+- [FANUC ROBOCUT](https://innovativemachinery.com/machines/fanuc-robocut.html): ask for a written quote on a wire EDM; send thickness, material and volume
+- [Nakamura-Tome](https://innovativemachinery.com/machines/nakamura-tome.html): ask for a written quote on a multitasking lathe; send bar size, operations and volume
+- [YASDA](https://innovativemachinery.com/machines/yasda.html): ask for a written quote on a precision machining center; send the tolerance and volume
+- [OKK](https://innovativemachinery.com/machines/okk.html): ask for a written quote on an OKK machining center; name the series and the destination country
+- [KIWA](https://innovativemachinery.com/machines/kiwa.html): ask for a written quote on a KIWA machining center; send pallet needs and volume
+- [United Grinding](https://innovativemachinery.com/machines/united-grinding.html): ask for a written quote on STUDER or WALTER; describe the grinding job and workpiece
