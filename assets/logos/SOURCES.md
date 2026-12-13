@@ -1,17 +1,17 @@
-# Logo sources (same files as floridacnc.com; downloaded 2026-10-18)
+# Logo sources
 
 Logos identify the 7 machine lines. Trademarks belong to their owners.
-No Methods Machine Tools logo is used. Header/footer use a plain text wordmark: INNOVATIVE **MACHINERY**.
+No Methods Machine Tools logo is used. Header and footer use a plain text wordmark: INNOVATIVE **MACHINERY**.
+
+Pages request the `.webp` files in this folder. The PNG masters live in `masters/` so they are not served at the same paths as another site. The artwork itself is the manufacturer logo, kept as a source file.
 
 | File | Brand | Source |
 |---|---|---|
-| fanuc.png | FANUC | Same asset as floridacnc.com |
-| nakamura-tome.png | Nakamura-Tome | Same asset as floridacnc.com |
-| yasda.png | YASDA | Same asset as floridacnc.com |
-| okk.png | OKK | Same asset as floridacnc.com |
-| kiwa.png | KIWA | Same asset as floridacnc.com |
-| united-grinding.png | UNITED GRINDING | grinding.com CDN (same as floridacnc.com) |
+| masters/fanuc.png | FANUC | Manufacturer logo, source PNG |
+| masters/nakamura-tome.png | Nakamura-Tome | Manufacturer logo, source PNG |
+| masters/yasda.png | YASDA | Manufacturer logo, source PNG |
+| masters/okk.png | OKK | Manufacturer logo, source PNG |
+| masters/kiwa.png | KIWA | Manufacturer logo, source PNG |
+| masters/united-grinding.png | UNITED GRINDING | grinding.com CDN artwork, source PNG |
 
-Fonts and colors match floridacnc.com (Teko + Poppins, red #D70023).
-
-Pages request the `.webp` exports next to these PNGs (about 2× the on-screen height). The PNGs stay in the repo as the source files.
+Fonts are Teko and Poppins (SIL OFL, self-hosted). Accent color is red #D70023.
