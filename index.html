@@ -28,6 +28,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/teko.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
@@ -77,40 +78,82 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap header-in">
-    <a class="logo" href="/" aria-label="Innovative Machinery home">
-      <img src="/assets/brand/im-logo-transparent.png" alt="Innovative Machinery" width="2302" height="600">
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="/inventory/">Inventory</a>
-      <a href="/sell/">Sell a Machine</a>
-      <a href="/#sourcing">Sourcing</a>
-      <a href="/about/">About</a>
-      <a class="nav-cta" href="/#quote">Request a Quote</a>
-    </nav>
+<div class="home-chrome">
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="/inventory/">Pre-Owned Equipment</a>
+      <a href="/#quote">Contact Us <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
-</header>
+  <header class="site-header home-header">
+    <div class="home-header-in">
+      <a class="home-brand" href="/" aria-label="Innovative Machinery CNC Machine Sales home">
+        <span class="home-brand-blk">
+          <span class="home-wm">Innovative <b>Machinery</b></span>
+          <span class="home-wm-sub">CNC Machine Sales</span>
+        </span>
+        <span class="home-slash" aria-hidden="true"></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav home-nav" id="site-nav" aria-label="Main">
+        <details class="nav-dd">
+          <summary>Inventory</summary>
+          <div class="nav-dd-menu">
+            <a href="/inventory/">All pre-owned equipment</a>
+            <a href="/inventory/?category=lathe">Turning</a>
+            <a href="/inventory/?category=machining">Machining centers</a>
+            <a href="/inventory/?category=swiss">Swiss</a>
+            <a href="/inventory/?category=edm">EDM</a>
+            <a href="/inventory/?category=grinders">Grinding</a>
+            <a href="/?category=automation#quote">Automation</a>
+          </div>
+        </details>
+        <a href="/sell/">Sell Equipment</a>
+        <a href="/about/">About</a>
+        <a class="nav-cta" href="/#quote">Contact</a>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <main id="main">
-<section class="hero" id="top">
-  <div class="wrap">
-    <p class="eyebrow">Independent multi-brand dealer</p>
-    <h1>Used CNC Machinery — Buy, Sell &amp; Nationwide Sourcing</h1>
-    <p class="lead">Innovative Machinery buys, sells, and sources used CNC equipment across brands. Every listing is Quote for Price. We coordinate inspection, rigging, and freight so a machine can move from a shop floor to yours.</p>
-    <ul class="hero-points">
-      <li>Quote for Price on every machine</li>
-      <li>Under-power inspection coordination</li>
-      <li>Rigging and freight planning</li>
-    </ul>
-    <div class="btns">
-      <a class="btn btn-g" href="#quote">Request a Quote</a>
-      <a class="btn btn-o" href="/inventory/">Browse inventory</a>
-      <a class="btn btn-o" href="/sell/">Sell a machine</a>
+<section class="hero home-hero" id="top">
+  <div class="wrap home-hero-in">
+    <div class="hero-slash" aria-hidden="true"></div>
+    <div class="home-hero-copy">
+      <p class="eyebrow">Buy. Sell. Source. Worldwide.</p>
+      <h1>Used CNC<br>Machinery</h1>
+      <p class="lead">From individual machines to complete manufacturing facilities, we connect buyers and sellers of quality pre-owned CNC equipment worldwide.</p>
+      <div class="btns">
+        <a class="btn btn-g" href="/inventory/">Browse Inventory</a>
+        <a class="btn btn-k" href="#sell">Sell Your Machine</a>
+        <a class="btn btn-outline" href="#quote">Request a Machine</a>
+      </div>
     </div>
+    <figure class="home-hero-photo">
+      <!-- Swap the hero photo by replacing /assets/hero/machine.jpg or changing --hero-machine-image in site.css. Fade is CSS only. Current file is a placeholder. -->
+      <img src="/assets/hero/machine.jpg" alt="CNC turning center with control panel" width="1280" height="960">
+      <figcaption class="hero-credit">Placeholder photo: Nathaniel C. Sheetz / Wikimedia Commons, CC BY-SA 3.0</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cat-band" id="browse-category" aria-labelledby="browse-category-heading">
+  <div class="wrap cat-band-in">
+    <div class="cat-band-label">
+      <span class="kicker">Browse by</span>
+      <h2 id="browse-category-heading">Category</h2>
+    </div>
+    <nav class="cat-band-links" aria-label="Browse inventory by category">
+      <a href="/inventory/?category=lathe">Turning</a>
+      <a href="/inventory/?category=machining">Machining Centers</a>
+      <a href="/inventory/?category=swiss">Swiss</a>
+      <a href="/inventory/?category=edm">EDM</a>
+      <a href="/inventory/?category=grinders">Grinding</a>
+      <a href="/?category=automation#quote">Automation</a>
+    </nav>
   </div>
 </section>
 
@@ -144,13 +187,14 @@
       <label class="skip" for="inventory-category">Filter by category</label>
       <select id="inventory-category">
         <option value="all">All categories</option>
+        <option value="lathe">Turning</option>
+        <option value="machining">Machining Centers</option>
         <option value="vmc">Vertical Machining Centers</option>
         <option value="hmc">Horizontal Machining Centers</option>
-        <option value="lathe">CNC Lathes &amp; Turning Centers</option>
         <option value="5axis">5-Axis &amp; Mill-Turn</option>
-        <option value="swiss">Swiss-Type Lathes</option>
-        <option value="edm">Wire &amp; Sinker EDM</option>
-        <option value="grinders">Grinders &amp; Fab</option>
+        <option value="swiss">Swiss</option>
+        <option value="edm">EDM</option>
+        <option value="grinders">Grinding</option>
       </select>
       <a class="btn btn-ghost" href="/inventory/">Full catalog</a>
     </div>

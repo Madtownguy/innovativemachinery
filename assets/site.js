@@ -6,7 +6,10 @@
     "horizontal machining centers": "hmc",
     lathe: "lathe",
     lathes: "lathe",
+    turning: "lathe",
     "cnc lathes & turning centers": "lathe",
+    machining: "machining",
+    "machining centers": "machining",
     "5axis": "5axis",
     "5-axis": "5axis",
     "5-axis & mill-turn": "5axis",
@@ -15,7 +18,9 @@
     edm: "edm",
     "wire & sinker edm": "edm",
     grinders: "grinders",
-    "grinders & fab": "grinders"
+    grinding: "grinders",
+    "grinders & fab": "grinders",
+    automation: "automation"
   };
 
   function $(sel, root) {
@@ -103,8 +108,9 @@
     if (machineField && machineLabel) machineField.value = machineLabel;
     if (categoryField && category) {
       var wanted = catKey(category);
+      if (wanted === "automation" || wanted === "machining") wanted = "sourcing / other";
       $all("option", categoryField).forEach(function (opt) {
-        if (catKey(opt.value) === wanted || catKey(opt.textContent) === wanted) {
+        if (catKey(opt.value) === wanted || catKey(opt.textContent) === wanted || norm(opt.value).toLowerCase() === wanted) {
           categoryField.value = opt.value;
         }
       });
@@ -140,7 +146,14 @@
     var cat = catKey(category);
     var filtered = machines.filter(function (machine) {
       if (featuredOnly && machine.featured === false && !q && (!cat || cat === "all")) return false;
-      if (cat && cat !== "all" && catKey(machine.category) !== cat) return false;
+      if (cat && cat !== "all") {
+        var machineCat = catKey(machine.category);
+        if (cat === "machining") {
+          if (machineCat !== "vmc" && machineCat !== "hmc" && machineCat !== "5axis") return false;
+        } else if (machineCat !== cat) {
+          return false;
+        }
+      }
       if (!q) return true;
       var hay = [machine.make, machine.model, machine.control, machine.categoryLabel, machine.category, machine.year, machine.summary, machine.status]
         .join(" ")
@@ -193,6 +206,11 @@
     toggle.addEventListener("click", function () {
       var open = header.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", function (event) {
+      $all(".nav-dd").forEach(function (dd) {
+        if (!dd.contains(event.target)) dd.removeAttribute("open");
+      });
     });
   }
 
