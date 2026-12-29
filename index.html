@@ -28,6 +28,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/teko.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
@@ -77,40 +78,68 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap header-in">
-    <a class="logo" href="/" aria-label="Innovative Machinery home">
-      <img src="/assets/brand/im-logo-transparent.png" alt="Innovative Machinery" width="2302" height="600">
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="/inventory/">Inventory</a>
-      <a href="/sell/">Sell a Machine</a>
-      <a href="/#sourcing">Sourcing</a>
-      <a href="/about/">About</a>
-      <a class="nav-cta" href="/#quote">Request a Quote</a>
-    </nav>
+<div class="home-chrome">
+  <div class="topbar">
+    <div class="topbar-in">
+      <a href="/inventory/">Used Inventory</a>
+      <a href="/#quote">Request a Quote <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
-</header>
+  <header class="site-header home-header">
+    <div class="home-header-in">
+      <a class="home-brand" href="/" aria-label="Innovative Machinery CNC Machine Sales home">
+        <span class="home-brand-blk">
+          <span class="home-wm">Innovative <b>Machinery</b></span>
+          <span class="home-wm-sub">CNC Machine Sales</span>
+        </span>
+        <span class="home-slash" aria-hidden="true"></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav home-nav" id="site-nav" aria-label="Main">
+        <details class="nav-dd">
+          <summary>Machines</summary>
+          <div class="nav-dd-menu">
+            <a href="/inventory/">Used inventory</a>
+            <a href="/#categories">Equipment categories</a>
+            <a href="/machines/">All machines</a>
+            <a href="/inventory/?category=vmc">Vertical machining centers</a>
+            <a href="/inventory/?category=hmc">Horizontal machining centers</a>
+            <a href="/inventory/?category=lathe">CNC lathes</a>
+            <a href="/inventory/?category=5axis">5-axis and mill-turn</a>
+            <a href="/inventory/?category=swiss">Swiss-type lathes</a>
+            <a href="/inventory/?category=edm">Wire and sinker EDM</a>
+            <a href="/inventory/?category=grinders">Grinders</a>
+          </div>
+        </details>
+        <a href="/about/">About</a>
+        <a href="/videos/">Videos</a>
+        <a class="nav-cta" href="/#quote">Request a Quote</a>
+      </nav>
+    </div>
+  </header>
+</div>
 
 <main id="main">
-<section class="hero" id="top">
-  <div class="wrap">
-    <p class="eyebrow">Independent multi-brand dealer</p>
-    <h1>Used CNC Machinery — Buy, Sell &amp; Nationwide Sourcing</h1>
-    <p class="lead">Innovative Machinery buys, sells, and sources used CNC equipment across brands. Every listing is Quote for Price. We coordinate inspection, rigging, and freight so a machine can move from a shop floor to yours.</p>
-    <ul class="hero-points">
-      <li>Quote for Price on every machine</li>
-      <li>Under-power inspection coordination</li>
-      <li>Rigging and freight planning</li>
-    </ul>
-    <div class="btns">
-      <a class="btn btn-g" href="#quote">Request a Quote</a>
-      <a class="btn btn-o" href="/inventory/">Browse inventory</a>
-      <a class="btn btn-o" href="/sell/">Sell a machine</a>
+<section class="hero home-hero" id="top">
+  <div class="wrap home-hero-in">
+    <div class="hero-slash" aria-hidden="true"></div>
+    <div class="home-hero-copy">
+      <p class="eyebrow">Email Quote Desk • Worldwide</p>
+      <h1>Worldwide<br>CNC Machine<br>Quotes</h1>
+      <p class="lead">Send us your part, material and volume. We'll match your application to the right machine and email you a written quote.</p>
+      <div class="btns">
+        <a class="btn btn-g" href="#quote">Request a Quote</a>
+        <a class="btn btn-k" href="/inventory/">View Machines</a>
+        <a class="btn btn-outline" href="/inventory/">Used CNC Inventory</a>
+      </div>
     </div>
+    <figure class="home-hero-photo">
+      <!-- Swap the hero photo by replacing /assets/hero/machine.jpg or changing --hero-machine-image in site.css. Grayscale and fade are CSS only. -->
+      <img src="/assets/hero/machine.jpg" alt="CNC turning center with control panel" width="1280" height="960">
+      <figcaption class="hero-credit">Machine photo: Nathaniel C. Sheetz / Wikimedia Commons, CC BY-SA 3.0</figcaption>
+    </figure>
   </div>
 </section>
 

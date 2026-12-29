@@ -194,6 +194,11 @@
       var open = header.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
+    document.addEventListener("click", function (event) {
+      $all(".nav-dd").forEach(function (dd) {
+        if (!dd.contains(event.target)) dd.removeAttribute("open");
+      });
+    });
   }
 
   document.addEventListener("click", function (event) {
